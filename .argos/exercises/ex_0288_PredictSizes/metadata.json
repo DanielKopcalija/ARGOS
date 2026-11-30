@@ -1,0 +1,11 @@
+{
+  "$schema": "../metadata.schema.json",
+  "name": "Predict Sizes",
+  "description": "Print the size in bytes of arrays, pointers and arrays of pointers using sizeof.",
+  "difficulty": "easy",
+  "language": "c",
+  "skills": [
+    "sizeof",
+    "arrays_of_pointers"
+  ]
+}
