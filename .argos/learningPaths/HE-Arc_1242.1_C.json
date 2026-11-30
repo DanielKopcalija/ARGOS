@@ -104,11 +104,10 @@
     },
     {
       "name": "Pointer arithmetic",
-      "pointsToComplete": 8,
+      "pointsToComplete": 3,
       "exercises": [
         "ex_0190_ReverseInplacePtr",
-        "ex_0192_ArraySlice",
-        "ex_0282_PrefetchDemo"
+        "ex_0192_ArraySlice"
       ]
     },
     {
@@ -132,10 +131,9 @@
     },
     {
       "name": "2d dynamic allocation",
-      "pointsToComplete": 4,
+      "pointsToComplete": 2,
       "exercises": [
-        "ex_0207_Alloc2dGrid",
-        "ex_0208_GrayscaleImage"
+        "ex_0207_Alloc2dGrid"
       ]
     },
     {
