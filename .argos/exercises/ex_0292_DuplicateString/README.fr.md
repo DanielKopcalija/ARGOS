@@ -38,6 +38,7 @@ char *copy = ex_0292_DuplicateString("");
 
 ## Contraintes
 
-- La copie est allouée avec **`malloc`** : l'appelant l'utilise après le retour
-  de la fonction, puis la libère avec **`free`**.
+- L'appelant libère la copie avec **`free`**.
+- **`calloc`** n'est pas autorisé : toute allocation utilise **`malloc`**.
+- **`strdup`** et **`strndup`** ne sont pas autorisées.
 - Si l'allocation échoue, la fonction retourne **`NULL`**.
