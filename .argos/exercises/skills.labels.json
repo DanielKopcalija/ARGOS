@@ -115,6 +115,10 @@
     "fr": "allocation dynamique 2D",
     "en": "2D dynamic allocation"
   },
+  "arrays_of_pointers": {
+    "fr": "tableaux de pointeurs",
+    "en": "arrays of pointers"
+  },
   "modularization_headers": {
     "fr": "modularisation / fichiers d'en-tête",
     "en": "modularization / header files"
