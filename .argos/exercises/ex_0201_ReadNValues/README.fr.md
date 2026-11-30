@@ -75,6 +75,7 @@ retournent **`NULL`**.
 
 - Le tableau est alloué avec **`malloc`** : l'appelant l'utilise après le retour
   de la fonction, puis le libère avec **`free`**.
+- **`calloc`** n'est pas autorisé : toute allocation utilise **`malloc`**.
 - Si l'allocation échoue, la fonction retourne **`NULL`**.
 - Quand la fonction retourne **`NULL`**, aucune mémoire n'est perdue.
 - Gérez les erreurs de saisie : les entrées non numériques sont ignorées.

@@ -75,6 +75,7 @@ return **`NULL`**.
 
 - The array is allocated with **`malloc`**: the caller uses it after the function
   has returned, then releases it with **`free`**.
+- **`calloc`** is not allowed: every allocation uses **`malloc`**.
 - If the allocation fails, the function returns **`NULL`**.
 - When the function returns **`NULL`**, no memory is leaked.
 - Handle input errors: entries that are not numbers are ignored.
