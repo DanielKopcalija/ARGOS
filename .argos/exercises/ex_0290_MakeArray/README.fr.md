@@ -37,7 +37,7 @@ int *values = ex_0290_MakeArray(1);
 
 ## Contraintes
 
-- Le tableau est alloué avec **`malloc`** : l'appelant l'utilise après le retour
-  de la fonction, puis le libère avec **`free`**.
+- L'appelant libère le tableau retourné avec **`free`**.
+- **`calloc`** n'est pas autorisé : toute allocation utilise **`malloc`**.
 - **`n`** vaut au moins **`1`**.
 - Si l'allocation échoue, la fonction retourne **`NULL`**.

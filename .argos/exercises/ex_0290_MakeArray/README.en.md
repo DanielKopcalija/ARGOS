@@ -37,7 +37,7 @@ int *values = ex_0290_MakeArray(1);
 
 ## Constraints
 
-- The array is allocated with **`malloc`**: the caller uses it after the function
-  has returned, then releases it with **`free`**.
+- The caller releases the returned array with **`free`**.
+- **`calloc`** is not allowed: every allocation uses **`malloc`**.
 - **`n`** is at least **`1`**.
 - If the allocation fails, the function returns **`NULL`**.
