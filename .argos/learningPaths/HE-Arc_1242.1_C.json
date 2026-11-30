@@ -56,14 +56,15 @@
     },
     {
       "name": "Arrays",
-      "pointsToComplete": 10,
+      "pointsToComplete": 12,
       "exercises": [
         "ex_0023_CompareArray",
         "ex_0024_PrintArray",
         "ex_0025_FillArray",
         "ex_0026_ArraySum",
         "ex_0027_Array2DSum",
-        "ex_0028_DotProduct"
+        "ex_0028_DotProduct",
+        "ex_0158_CountingSort"
       ]
     },
     {
@@ -104,10 +105,47 @@
     },
     {
       "name": "Pointer arithmetic",
-      "pointsToComplete": 3,
+      "pointsToComplete": 8,
       "exercises": [
         "ex_0190_ReverseInplacePtr",
-        "ex_0192_ArraySlice"
+        "ex_0192_ArraySlice",
+        "ex_0282_PrefetchDemo"
+      ]
+    },
+    {
+      "name": "Sizeof operator",
+      "pointsToComplete": 2,
+      "exercises": [
+        "ex_0288_PredictSizes",
+        "ex_0289_BytesNeeded"
+      ]
+    },
+    {
+      "name": "Dynamic allocation",
+      "pointsToComplete": 9,
+      "exercises": [
+        "ex_0197_AllocFreeSafe",
+        "ex_0198_AllocMatrixRuntime",
+        "ex_0200_DynamicVector",
+        "ex_0201_ReadNValues",
+        "ex_0290_MakeArray",
+        "ex_0292_DuplicateString"
+      ]
+    },
+    {
+      "name": "2d dynamic allocation",
+      "pointsToComplete": 4,
+      "exercises": [
+        "ex_0207_Alloc2dGrid",
+        "ex_0208_GrayscaleImage"
+      ]
+    },
+    {
+      "name": "Arrays of pointers",
+      "pointsToComplete": 3,
+      "exercises": [
+        "ex_0291_WeekDayLetter",
+        "ex_0293_ReverseSentences"
       ]
     }
   ]

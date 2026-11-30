@@ -7,6 +7,10 @@
     "fr": "variables et types",
     "en": "variables and types"
   },
+  "sizeof": {
+    "fr": "opérateur sizeof",
+    "en": "sizeof operator"
+  },
   "arithmetic_operators": {
     "fr": "opérateurs arithmétiques",
     "en": "arithmetic operators"
