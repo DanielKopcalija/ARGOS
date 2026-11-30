@@ -86,6 +86,7 @@ count = ex_0200_DynamicVector(&v, -2);
 ## Contraintes
 
 - Les tableaux sont alloués avec **`malloc`** ; **`realloc`** n'est pas utilisé.
+- **`calloc`** n'est pas autorisé : toute allocation utilise **`malloc`**.
 - **`vector`** n'est jamais **`NULL`**, et **`vector->data`** vaut soit
   **`NULL`** (vecteur vide), soit un tableau alloué par
   **`ex_0200_DynamicVector`**.

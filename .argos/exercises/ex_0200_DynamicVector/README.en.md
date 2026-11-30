@@ -83,6 +83,7 @@ the first five elements of **`v.data`** are **`{7, 3, 5, 9, -2}`**.
 ## Constraints
 
 - The arrays are allocated with **`malloc`**; **`realloc`** is not used.
+- **`calloc`** is not allowed: every allocation uses **`malloc`**.
 - **`vector`** is never **`NULL`**, and **`vector->data`** is either **`NULL`**
   (empty vector) or an array allocated by **`ex_0200_DynamicVector`**.
 - No memory is leaked: the caller frees **`v.data`** with **`free`** when the
