@@ -7,3 +7,7 @@
 
 // Function definitions
 // TODO: implement ex_0182_StringViaPtr
+int ex_0182_StringViaPtr(char const *text)
+{
+    return 1;
+}

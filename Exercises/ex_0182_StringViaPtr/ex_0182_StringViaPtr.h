@@ -8,5 +8,6 @@
 // Local includes
 
 // Function prototypes
+int ex_0182_StringViaPtr(char const *text); 
 
 #endif // EX_0182_STRINGVIAPTR_H
