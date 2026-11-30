@@ -56,15 +56,14 @@
     },
     {
       "name": "Arrays",
-      "pointsToComplete": 12,
+      "pointsToComplete": 10,
       "exercises": [
         "ex_0023_CompareArray",
         "ex_0024_PrintArray",
         "ex_0025_FillArray",
         "ex_0026_ArraySum",
         "ex_0027_Array2DSum",
-        "ex_0028_DotProduct",
-        "ex_0158_CountingSort"
+        "ex_0028_DotProduct"
       ]
     },
     {
@@ -122,12 +121,11 @@
     },
     {
       "name": "Dynamic allocation",
-      "pointsToComplete": 9,
+      "pointsToComplete": 6,
       "exercises": [
         "ex_0197_AllocFreeSafe",
         "ex_0198_AllocMatrixRuntime",
         "ex_0200_DynamicVector",
-        "ex_0201_ReadNValues",
         "ex_0290_MakeArray",
         "ex_0292_DuplicateString"
       ]

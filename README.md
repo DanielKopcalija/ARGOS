@@ -225,6 +225,7 @@ Keep it open while you work: it refreshes by itself after each `check`.
 | 0190 | [Reverse Inplace Ptr](.argos/exercises/ex_0190_ReverseInplacePtr/README.en.md) · [fr](.argos/exercises/ex_0190_ReverseInplacePtr/README.fr.md) | pointer arithmetic | 🟢 easy |
 | 0192 | [Array Slice](.argos/exercises/ex_0192_ArraySlice/README.en.md) · [fr](.argos/exercises/ex_0192_ArraySlice/README.fr.md) | pointer arithmetic | 🟡 medium |
 | 0197 | [Alloc Free Safe](.argos/exercises/ex_0197_AllocFreeSafe/README.en.md) · [fr](.argos/exercises/ex_0197_AllocFreeSafe/README.fr.md) | dynamic allocation | 🟢 easy |
+| 0198 | [Alloc Matrix Runtime](.argos/exercises/ex_0198_AllocMatrixRuntime/README.en.md) · [fr](.argos/exercises/ex_0198_AllocMatrixRuntime/README.fr.md) | dynamic allocation | 🟢 easy |
 | 0200 | [Dynamic Vector](.argos/exercises/ex_0200_DynamicVector/README.en.md) · [fr](.argos/exercises/ex_0200_DynamicVector/README.fr.md) | dynamic allocation | 🟡 medium |
 | 0201 | [Read N Values](.argos/exercises/ex_0201_ReadNValues/README.en.md) · [fr](.argos/exercises/ex_0201_ReadNValues/README.fr.md) | dynamic allocation | 🟡 medium |
 | 0288 | [Size Of Type](.argos/exercises/ex_0288_SizeOfType/README.en.md) · [fr](.argos/exercises/ex_0288_SizeOfType/README.fr.md) | sizeof operator, strings | 🟢 easy |
