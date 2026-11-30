@@ -228,6 +228,7 @@ Keep it open while you work: it refreshes by itself after each `check`.
 | 0198 | [Alloc Matrix Runtime](.argos/exercises/ex_0198_AllocMatrixRuntime/README.en.md) · [fr](.argos/exercises/ex_0198_AllocMatrixRuntime/README.fr.md) | dynamic allocation | 🟢 easy |
 | 0200 | [Dynamic Vector](.argos/exercises/ex_0200_DynamicVector/README.en.md) · [fr](.argos/exercises/ex_0200_DynamicVector/README.fr.md) | dynamic allocation | 🟡 medium |
 | 0201 | [Read N Values](.argos/exercises/ex_0201_ReadNValues/README.en.md) · [fr](.argos/exercises/ex_0201_ReadNValues/README.fr.md) | dynamic allocation | 🟡 medium |
+| 0207 | [Alloc 2D Grid](.argos/exercises/ex_0207_Alloc2dGrid/README.en.md) · [fr](.argos/exercises/ex_0207_Alloc2dGrid/README.fr.md) | 2D dynamic allocation | 🟡 medium |
 | 0288 | [Size Of Type](.argos/exercises/ex_0288_SizeOfType/README.en.md) · [fr](.argos/exercises/ex_0288_SizeOfType/README.fr.md) | sizeof operator, strings | 🟢 easy |
 | 0289 | [Bytes Needed](.argos/exercises/ex_0289_BytesNeeded/README.en.md) · [fr](.argos/exercises/ex_0289_BytesNeeded/README.fr.md) | sizeof operator, dynamic allocation | 🟢 easy |
 | 0290 | [Make Array](.argos/exercises/ex_0290_MakeArray/README.en.md) · [fr](.argos/exercises/ex_0290_MakeArray/README.fr.md) | dynamic allocation | 🟢 easy |
