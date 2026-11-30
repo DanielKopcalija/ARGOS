@@ -230,6 +230,7 @@ Keep it open while you work: it refreshes by itself after each `check`.
 | 0289 | [Bytes Needed](.argos/exercises/ex_0289_BytesNeeded/README.en.md) · [fr](.argos/exercises/ex_0289_BytesNeeded/README.fr.md) | sizeof operator, dynamic allocation | 🟢 easy |
 | 0290 | [Make Array](.argos/exercises/ex_0290_MakeArray/README.en.md) · [fr](.argos/exercises/ex_0290_MakeArray/README.fr.md) | dynamic allocation | 🟢 easy |
 | 0291 | [Week Day Letter](.argos/exercises/ex_0291_WeekDayLetter/README.en.md) · [fr](.argos/exercises/ex_0291_WeekDayLetter/README.fr.md) | arrays of pointers, strings | 🟢 easy |
+| 0292 | [Duplicate String](.argos/exercises/ex_0292_DuplicateString/README.en.md) · [fr](.argos/exercises/ex_0292_DuplicateString/README.fr.md) | dynamic allocation, strings | 🟢 easy |
 <!-- CATALOGUE:END -->
 
 ## License
