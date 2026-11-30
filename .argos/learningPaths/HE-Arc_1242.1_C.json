@@ -116,7 +116,7 @@
       "name": "Sizeof operator",
       "pointsToComplete": 2,
       "exercises": [
-        "ex_0288_PredictSizes",
+        "ex_0288_SizeOfType",
         "ex_0289_BytesNeeded"
       ]
     },

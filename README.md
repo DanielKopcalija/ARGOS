@@ -224,7 +224,7 @@ Keep it open while you work: it refreshes by itself after each `check`.
 | 0189 | [Pointer Compare](.argos/exercises/ex_0189_PointerCompare/README.en.md) · [fr](.argos/exercises/ex_0189_PointerCompare/README.fr.md) | pointers / dereferencing | 🟡 medium |
 | 0190 | [Reverse Inplace Ptr](.argos/exercises/ex_0190_ReverseInplacePtr/README.en.md) · [fr](.argos/exercises/ex_0190_ReverseInplacePtr/README.fr.md) | pointer arithmetic | 🟢 easy |
 | 0192 | [Array Slice](.argos/exercises/ex_0192_ArraySlice/README.en.md) · [fr](.argos/exercises/ex_0192_ArraySlice/README.fr.md) | pointer arithmetic | 🟡 medium |
-| 0288 | [Predict Sizes](.argos/exercises/ex_0288_PredictSizes/README.en.md) · [fr](.argos/exercises/ex_0288_PredictSizes/README.fr.md) | sizeof operator, arrays of pointers | 🟢 easy |
+| 0288 | [Size Of Type](.argos/exercises/ex_0288_SizeOfType/README.en.md) · [fr](.argos/exercises/ex_0288_SizeOfType/README.fr.md) | sizeof operator, strings | 🟢 easy |
 | 0291 | [Week Day Letter](.argos/exercises/ex_0291_WeekDayLetter/README.en.md) · [fr](.argos/exercises/ex_0291_WeekDayLetter/README.fr.md) | arrays of pointers, strings | 🟢 easy |
 <!-- CATALOGUE:END -->
 
