@@ -1,11 +1,7 @@
-// The student's C code may assign malloc's void * without a cast, which C++ rejects.
-#pragma GCC diagnostic push
-#pragma GCC diagnostic warning "-fpermissive"
 extern "C"
 {
-  #include "../../../Exercises/ex_0290_MakeArray/ex_0290_MakeArray.c"
+  #include "../../../Exercises/ex_0290_MakeArray/ex_0290_MakeArray.h"
 }
-#pragma GCC diagnostic pop
 
 #include <gtest/gtest.h>
 

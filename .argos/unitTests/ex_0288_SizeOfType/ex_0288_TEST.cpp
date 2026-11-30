@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0288_SizeOfType/ex_0288_SizeOfType.c"
+  #include "../../../Exercises/ex_0288_SizeOfType/ex_0288_SizeOfType.h"
 }
 
 #include <gtest/gtest.h>

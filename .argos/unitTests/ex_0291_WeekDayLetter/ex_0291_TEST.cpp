@@ -1,6 +1,6 @@
 extern "C"
 {
-  #include "../../../Exercises/ex_0291_WeekDayLetter/ex_0291_WeekDayLetter.c"
+  #include "../../../Exercises/ex_0291_WeekDayLetter/ex_0291_WeekDayLetter.h"
 }
 
 #include <gtest/gtest.h>
