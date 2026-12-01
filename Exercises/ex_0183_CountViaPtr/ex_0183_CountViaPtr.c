@@ -7,3 +7,15 @@
 
 // Function definitions
 // TODO: implement ex_0183_CountViaPtr
+void ex_0183_CountViaPtr(int values[], int size, int target, int *counter)
+{
+    int cpt = 0;
+    for(int i = 0; i < size; ++i)
+    {
+        if(values[i] == target)
+        {
+            cpt++;
+        }
+    }
+    *counter = cpt;
+}
