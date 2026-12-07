@@ -143,6 +143,13 @@
         "ex_0291_WeekDayLetter",
         "ex_0293_ReverseSentences"
       ]
+    },
+    {
+      "name": "Function pointers",
+      "pointsToComplete": 2,
+      "exercises": [
+        "ex_0217_MapFunction"
+      ]
     }
   ]
 }
