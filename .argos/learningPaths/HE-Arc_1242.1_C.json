@@ -153,6 +153,13 @@
       ]
     },
     {
+      "name": "Variadic functions",
+      "pointsToComplete": 1,
+      "exercises": [
+        "ex_0295_SumOf"
+      ]
+    },
+    {
       "name": "Function pointers",
       "pointsToComplete": 2,
       "exercises": [

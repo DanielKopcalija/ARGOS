@@ -238,6 +238,7 @@ Keep it open while you work: it refreshes by itself after each `check`.
 | 0292 | [Duplicate String](.argos/exercises/ex_0292_DuplicateString/README.en.md) · [fr](.argos/exercises/ex_0292_DuplicateString/README.fr.md) | dynamic allocation, strings | 🟢 easy |
 | 0293 | [Reverse Sentences](.argos/exercises/ex_0293_ReverseSentences/README.en.md) · [fr](.argos/exercises/ex_0293_ReverseSentences/README.fr.md) | arrays of pointers, strings | 🟡 medium |
 | 0294 | [Matrix Sum Vla](.argos/exercises/ex_0294_MatrixSumVla/README.en.md) · [fr](.argos/exercises/ex_0294_MatrixSumVla/README.fr.md) | 2D arrays as parameters | 🟡 medium |
+| 0295 | [Sum Of](.argos/exercises/ex_0295_SumOf/README.en.md) · [fr](.argos/exercises/ex_0295_SumOf/README.fr.md) | variadic functions | 🟢 easy |
 <!-- CATALOGUE:END -->
 
 ## License
