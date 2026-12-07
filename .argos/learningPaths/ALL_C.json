@@ -162,8 +162,9 @@
     },
     {
       "name": "Function pointers",
-      "pointsToComplete": 2,
+      "pointsToComplete": 4,
       "exercises": [
+        "ex_0215_ApplyCallback",
         "ex_0217_MapFunction"
       ]
     }
