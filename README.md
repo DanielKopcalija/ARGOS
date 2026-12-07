@@ -237,6 +237,7 @@ Keep it open while you work: it refreshes by itself after each `check`.
 | 0291 | [Week Day Letter](.argos/exercises/ex_0291_WeekDayLetter/README.en.md) · [fr](.argos/exercises/ex_0291_WeekDayLetter/README.fr.md) | arrays of pointers, strings | 🟢 easy |
 | 0292 | [Duplicate String](.argos/exercises/ex_0292_DuplicateString/README.en.md) · [fr](.argos/exercises/ex_0292_DuplicateString/README.fr.md) | dynamic allocation, strings | 🟢 easy |
 | 0293 | [Reverse Sentences](.argos/exercises/ex_0293_ReverseSentences/README.en.md) · [fr](.argos/exercises/ex_0293_ReverseSentences/README.fr.md) | arrays of pointers, strings | 🟡 medium |
+| 0294 | [Matrix Sum Vla](.argos/exercises/ex_0294_MatrixSumVla/README.en.md) · [fr](.argos/exercises/ex_0294_MatrixSumVla/README.fr.md) | 2D arrays as parameters | 🟡 medium |
 <!-- CATALOGUE:END -->
 
 ## License

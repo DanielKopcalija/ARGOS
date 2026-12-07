@@ -146,6 +146,13 @@
       ]
     },
     {
+      "name": "2d arrays as parameters",
+      "pointsToComplete": 2,
+      "exercises": [
+        "ex_0294_MatrixSumVla"
+      ]
+    },
+    {
       "name": "Function pointers",
       "pointsToComplete": 2,
       "exercises": [
