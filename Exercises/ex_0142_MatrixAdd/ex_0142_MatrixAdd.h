@@ -11,5 +11,6 @@
 #define NB_COLS 3
 
 // Function prototypes
+void ex_0142_MatrixAdd(int a[][NB_COLS], int b[][NB_COLS], int result[][NB_COLS], int rows);
 
 #endif // EX_0142_MATRIXADD_H
