@@ -171,9 +171,10 @@
     },
     {
       "name": "Linked lists",
-      "pointsToComplete": 2,
+      "pointsToComplete": 4,
       "exercises": [
-        "ex_0265_TemperatureListCreate"
+        "ex_0265_TemperatureListCreate",
+        "ex_0266_GradeListUpdate"
       ]
     }
   ]
