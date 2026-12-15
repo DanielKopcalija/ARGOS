@@ -168,6 +168,13 @@
         "ex_0217_MapFunction",
         "ex_0219_SortByCriterion"
       ]
+    },
+    {
+      "name": "Linked lists",
+      "pointsToComplete": 2,
+      "exercises": [
+        "ex_0265_TemperatureListCreate"
+      ]
     }
   ]
 }
